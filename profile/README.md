@@ -75,7 +75,7 @@ docker run --rm --device /dev/kfd --device /dev/dri \
   ghcr.io/luce-org/lucebox-hub:rocm
 ```
 
-Then point any OpenAI or Anthropic compatible client at `http://localhost:8000/v1`. To build from source, follow [Run the Server](https://github.com/Luce-Org/lucebox#run-the-server).
+Then point any OpenAI or Anthropic compatible client at `http://localhost:8000/v1`. To build from source, follow [Quick start](https://github.com/Luce-Org/lucebox#quick-start).
 
 ## Benchmarks
 
