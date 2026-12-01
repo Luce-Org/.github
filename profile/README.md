@@ -24,7 +24,7 @@
 
 ## What is Lucebox
 
-The Lucebox Zero 495 is an 11.97 L aluminium workstation that runs large open models on your desk. Inside: an AMD Radeon™ AI PRO R9700 (32 GB GDDR6, 640 GB/s) next to an AMD Ryzen™ AI MAX+ PRO 495 with 128 GB or 192 GB of LPDDR5X unified memory (273 GB/s), a 2 TB or 4 TB NVMe drive and a 1,000 W 80 PLUS Platinum SFX power supply. It has 10 GbE, Wi-Fi 7 and an optional 100 GbE cluster kit. It runs Ubuntu Server headless with the engine and tuned models already installed, and its OpenAI and Anthropic compatible API works with Claude Code, Codex, OpenCode, Hermes, OpenClaw, Pi and Open WebUI without changes.
+The Lucebox Zero 495 is an 11.97 L aluminium workstation that runs large open models on your desk. Inside: an AMD Radeon™ AI PRO R9700 (32 GB GDDR6, 640 GB/s) next to an AMD Ryzen™ AI MAX+ PRO 495 with 128 GB or 192 GB of LPDDR5X unified memory (273 GB/s), a 2 TB or 4 TB NVMe drive and a 1,000 W 80 PLUS Gold SFX power supply. It has 10 GbE, Wi-Fi 7 and an optional 100 GbE cluster kit. It runs Ubuntu Server headless with the engine and tuned models already installed, and its OpenAI and Anthropic compatible API works with Claude Code, Codex, OpenCode, Hermes, OpenClaw, Pi and Open WebUI without changes.
 
 **lucebox** is the open source inference engine behind it: speculative decoding, speculative prefill and custom kernels, tuned for each model and chip. It isn't tied to our hardware. It also runs on Strix Halo, the Radeon RX 7900 XT and XTX, NVIDIA cards from the RTX 2080 Ti to the RTX 5090, DGX Spark and Jetson AGX Thor.
 
@@ -75,7 +75,7 @@ docker run --rm --device /dev/kfd --device /dev/dri \
   ghcr.io/luce-org/lucebox-hub:rocm
 ```
 
-Then point any OpenAI or Anthropic compatible client at `http://localhost:8000/v1`. To build from source, follow [Run the Server](https://github.com/Luce-Org/lucebox#run-the-server).
+Then point any OpenAI or Anthropic compatible client at `http://localhost:8000/v1`. To build from source, follow [Quick start](https://github.com/Luce-Org/lucebox#quick-start).
 
 ## Benchmarks
 
@@ -101,7 +101,7 @@ Each run uses its own prompts, quantization and settings, so the rows don't rank
 
 ## Buy the hardware
 
-The Lucebox Zero 495 ships with the engine and tuned models installed. It starts at $6,499 for a limited time, $500 off the $6,999 list price, with 128 GB and 2 TB. You can add 192 GB of memory (+$2,000), a 4 TB drive (+$250) and the 100 GbE cluster kit (+$799 per machine). Every machine has a 72-hour burn-in and a 1-year warranty on parts and labor. The first deliveries are expected in January 2027, and 192 GB machines in February 2027.
+The Lucebox Zero 495 ships with the engine and tuned models installed. Base configuration (128 GB unified memory, 2 TB NVMe, 32 GB Radeon AI PRO R9700) starts at $5,999 in the US (+$2,200 for 192 GB), $6,199 in international USD outside the US, EU and UK (+$2,600 for 192 GB), €6,749 in the EU with VAT included (+€2,450 for 192 GB), and £5,499 in the UK before VAT (+£2,000 for 192 GB). A 4 TB drive adds $250 (€279 / £250) and the 2x 100 GbE cluster kit is $799 (€869 / £799) per machine. Worldwide shipping is included; import duties (and VAT outside the EU) are not included. Every machine has a 72-hour burn-in and a 1-year warranty on parts and labor. Deliveries are expected in January 2027 across all configurations.
 
 Order at [**lucebox.com**](https://www.lucebox.com).
 
